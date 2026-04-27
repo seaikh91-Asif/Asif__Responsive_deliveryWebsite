@@ -18,3 +18,5 @@ A modern, highly interactive, and fully responsive delivery service website. Bui
 * **HTML5** - Semantic markup
 * **CSS3** - Custom properties, animations, and responsive layouts
 * **JavaScript (Vanilla)** - DOM manipulation, theme switching, and scroll events
+
+  <img width="1280" height="720" alt="preview" src="https://github.com/user-attachments/assets/ba044472-3f6d-40f6-ae65-a295e700f39e" />
